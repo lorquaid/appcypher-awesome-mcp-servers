@@ -347,6 +347,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://pub.pbkrs.com/files/202211/TNosrY77nCxm6rtU/logo-without-title.svg" height="14"/> [LongPort OpenAPI](https://github.com/longportapp/openapi/tree/main/mcp)<sup><sup>⭐</sup></sup> - Provides real-time stock market data, provides AI access analysis and trading capabilities through MCP.
 - <img src="https://zbd.gg/favicon.ico" height="14"/> [ZBD](https://github.com/zebedeeio/zbd-payments-typescript-sdk/tree/main/packages/mcp-server)<sup><sup>⭐</sup></sup> - Interact with ZBD's payment processing APIs for instant global payments with Bitcoin and Lightning Network
 
+- <img src="https://blackflagalert.com/favicon.svg" height="14"/> [Black Flag Alert](https://github.com/lorquaid/black-flag-alert-mcp) - England & Wales company credit intelligence (R-Score 0-100), 5y financials, CCJs, winding-up petitions, and verified contacts across 5.1M firms.
+
 <br />
 
 ## 🧬 <a name="research-data"></a>Research & Data
